@@ -1,0 +1,14 @@
+{
+  "name": "habit-backend",
+  "version": "1.0.0",
+  "description": "Mini Habit Tracker - Backend Assignment (Node.js + Express)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
